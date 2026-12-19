@@ -1,0 +1,31 @@
+name: Publish to the MCP registry
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-oausos]
+    paths: [server.json, .github/workflows/publish-mcp-registry.yml]
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the bundle hash matches server.json
+        run: |
+          url=$(jq -r '.packages[0].identifier' server.json)
+          want=$(jq -r '.packages[0].fileSha256' server.json)
+          curl -fsSL "$url" -o bundle.mcpb
+          got=$(sha256sum bundle.mcpb | cut -d' ' -f1)
+          echo "want $want"; echo "got  $got"
+          test "$want" = "$got"
+      - name: Install mcp-publisher
+        run: curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      - name: Log in with GitHub OIDC
+        run: ./mcp-publisher login github-oidc
+      - name: Publish
+        run: ./mcp-publisher publish

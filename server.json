@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ArthurBrioche/cadre",
+  "title": "Cadre Video Editor",
+  "description": "Record and edit screen recordings in the local Cadre app for macOS, over loopback only.",
+  "version": "1.2.6",
+  "websiteUrl": "https://cadre.cam/agents.html",
+  "repository": {
+    "url": "https://github.com/ArthurBrioche/cadre-video-editor-plugin",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/ArthurBrioche/cadre-video-editor-plugin/releases/download/mcpb-v1.2.6/cadre-1.2.6.mcpb",
+      "fileSha256": "b5b1bea49bb4e7a473bf669a85911abcc040824b95c0cc881b3b566ca5ff1f58",
+      "version": "1.2.6",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
