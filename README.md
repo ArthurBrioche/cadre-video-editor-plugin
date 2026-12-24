@@ -1,5 +1,7 @@
 # Cadre Video Editor Agent Skill and Claude Plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-arthurbrioche-cadre-video-editor-plugin-d602ccc0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-arthurbrioche-cadre-video-editor-plugin-d602ccc0)
+
 Plugin v1.2.0 adds guidance for Cadre 1.2.0 composition layouts, speaker reframing and independently timed supporting text. The bridge is unchanged. New composition fields require Cadre 1.2.0 or later; the skills check the connected app version and retain the existing editing workflow for earlier apps.
 
 [Cadre](https://cadre.cam/) is a local screen recorder and non-destructive video editor for Apple Silicon Macs. This repository is the public, standalone reference source for Cadre's cross-agent `cadre-editor` and `cadre-motion-graphics` skills and token-free Claude plugin. The plugin pairs both skills with a small stdio bridge to Cadre's loopback-only Model Context Protocol (MCP) server.
