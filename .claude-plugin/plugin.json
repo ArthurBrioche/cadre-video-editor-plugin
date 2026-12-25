@@ -3,7 +3,7 @@
   "name": "cadre",
   "displayName": "Cadre Video Editor",
   "version": "1.2.0",
-  "description": "Record, edit, and add motion graphics to Cadre videos through its local MCP API.",
+  "description": "Record your Mac screen and edit the result by asking Claude: cuts, zooms, captions, titles and MP4 export, in the local Cadre app.",
   "author": {
     "name": "Cadre",
     "email": "jack@cadre.cam",
@@ -12,5 +12,22 @@
   "homepage": "https://cadre.cam/agents.html",
   "repository": "https://github.com/ArthurBrioche/cadre-video-editor-plugin",
   "license": "MIT",
-  "keywords": ["cadre", "screen-recording", "video-editing", "captions", "mcp", "claude"]
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://cadre.cam/docs/agent-api/overview.html",
+  "supportUrl": "https://cadre.cam/support.html",
+  "privacyPolicyUrl": "https://cadre.cam/privacy.html",
+  "termsOfServiceUrl": "https://cadre.cam/terms.html",
+  "network": {
+    "hosts": [
+      "127.0.0.1"
+    ]
+  },
+  "keywords": [
+    "cadre",
+    "screen-recording",
+    "video-editing",
+    "captions",
+    "mcp",
+    "claude"
+  ]
 }
