@@ -1,0 +1,15 @@
+{
+  "name": "cadre",
+  "description": "The Cadre Video Editor plugin, published by Cadre.",
+  "owner": {
+    "name": "Cadre",
+    "email": "jack@cadre.cam"
+  },
+  "plugins": [
+    {
+      "name": "cadre",
+      "source": "./",
+      "description": "Record your Mac screen and edit the result by asking Claude: cuts, zooms, captions, titles and MP4 export, in the local Cadre app."
+    }
+  ]
+}

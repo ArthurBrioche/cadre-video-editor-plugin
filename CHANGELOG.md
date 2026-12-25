@@ -4,6 +4,19 @@ All notable changes to the standalone Cadre Video Editor plugin (this
 repository) are documented here. The app and this plugin have independent
 release histories — see `README.md` for how the two are versioned.
 
+## [Unreleased]
+
+### Documentation
+
+- The README now opens with what the plugin does and states what it runs and contacts.
+- Corrected the export format (Cadre exports MP4, not MOV) and the name of the setup button in Cadre (**Set up Cowork**).
+
+### Added
+
+- Listing details for Anthropic's plugin directory: icon, support, documentation, privacy and terms links, and the loopback host.
+- A marketplace file, so Claude Code can install the plugin in one step.
+- The bridge, the launcher and both skills are unchanged.
+
 ## [1.2.0] - 2026-09-13
 
 ### Added
